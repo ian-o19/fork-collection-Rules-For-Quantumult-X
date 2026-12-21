@@ -1,0 +1,1 @@
+# fork-collection-Rules-For-Quantumult-X
