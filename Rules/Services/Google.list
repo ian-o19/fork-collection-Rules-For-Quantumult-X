@@ -1,0 +1,185 @@
+; ==========================================
+; 0. [可选] Google 软件安装包国内直连提速 (必须放最顶部才有效)
+; 默认注释关闭(全走代理最稳)；如需 Chrome 更新走直连，去掉下两行开头的分号即可
+; ==========================================
+; host-suffix, dl.google.com, DIRECT
+; host-suffix, tools.google.com, DIRECT
+
+; ==========================================
+; 1. Google Antigravity (IDE / CLI / Agent 后端)
+; ==========================================
+host-suffix, antigravity.google, Google
+host-suffix, antigravity-unleash.goog, Google
+host, antigravity.googleapis.com, Google
+host, antigravity-pa.googleapis.com, Google
+host, cloudcode-pa.googleapis.com, Google
+host, daily-cloudcode-pa.googleapis.com, Google
+host, daily-cloudcode-pa.sandbox.googleapis.com, Google
+host, autopush-cloudcode-pa.sandbox.googleapis.com, Google
+host, cloudaicompanion.googleapis.com, Google
+host, aicode.googleapis.com, Google
+host, businessaicode.googleapis.com, Google
+host, aida.googleapis.com, Google
+host-keyword, antigravity, Google
+
+; ==========================================
+; 2. Google Gemini / AI Studio / DeepMind / AI 生态
+; ==========================================
+host-suffix, gemini.google, Google
+host-suffix, gemini.google.com, Google
+host-suffix, bard.google.com, Google
+host, proactivebackend-pa.googleapis.com, Google
+host, robinfrontend-pa.googleapis.com, Google
+host, aisandbox-pa.googleapis.com, Google
+host-suffix, aistudio.google.com, Google
+host-suffix, makersuite.google.com, Google
+host-suffix, generativeai.google, Google
+host-suffix, ai.google.dev, Google
+host, generativelanguage.googleapis.com, Google
+host, aiplatform.googleapis.com, Google
+host, alkalimakersuite-pa.clients6.google.com, Google
+host, alkalicore-pa.clients6.google.com, Google
+host, webchannel-alkalimakersuite-pa.clients6.google.com, Google
+host-suffix, autodraw.com, Google
+host-suffix, deepmind.com, Google
+host-suffix, deepmind.google, Google
+host-suffix, notebooklm.google, Google
+host-suffix, notebooklm.google.com, Google
+host-suffix, jules.google, Google
+host-suffix, jules.google.com, Google
+host-suffix, labs.google, Google
+host-suffix, opal.google, Google
+host-suffix, stitch.withgoogle.com, Google
+host-suffix, tensorflow.org, Google
+host-suffix, tfhub.dev, Google
+
+; ==========================================
+; 3. Google & Alphabet 全站核心服务
+; ==========================================
+user-agent, *Google*, Google
+user-agent, com.google.*, Google
+
+; 主域名、新顶级域 (.google / .goog) 与全球多国后缀
+host-suffix, google.com, Google
+host-suffix, google.cn, Google
+host-suffix, google.com.hk, Google
+host-suffix, google.com.tw, Google
+host-suffix, google.co.jp, Google
+host-suffix, google.co.kr, Google
+host-suffix, google.com.sg, Google
+host-suffix, google.co.uk, Google
+host-suffix, google, Google
+host-suffix, goog, Google
+host-keyword, .google., Google
+
+; API / 静态文件 / 云存储 / Gmail / 短链 / 底层基础设施
+host-suffix, googleapis.com, Google
+host-suffix, googleapis.cn, Google
+host-suffix, gstatic.com, Google
+host-suffix, gstatic.cn, Google
+host-suffix, gmodules.com, Google
+host-suffix, googleusercontent.com, Google
+host-suffix, googledrive.com, Google
+host-suffix, googlesource.com, Google
+host-suffix, googlecode.com, Google
+host-suffix, gmail.com, Google
+host-suffix, googlemail.com, Google
+host-keyword, gmail, Google
+host-suffix, goo.gl, Google
+host-suffix, g.co, Google
+host-suffix, gvt0.com, Google
+host-suffix, gvt1.com, Google
+host-suffix, gvt2.com, Google
+host-suffix, gvt3.com, Google
+host-suffix, 1e100.net, Google
+host-suffix, 265.com, Google
+host-suffix, xn--ngstr-lra8j.com, Google
+
+; Alphabet / Android / Chrome / Cloud / Firebase / 开发者与独立站点
+host-suffix, abc.xyz, Google
+host-suffix, capitalg.com, Google
+host-suffix, gv.com, Google
+host-suffix, x.company, Google
+host-suffix, waymo.com, Google
+host-suffix, android.com, Google
+host-suffix, androidify.com, Google
+host-keyword, appspot, Google
+host-keyword, blogspot, Google
+host-suffix, blogger.com, Google
+host-suffix, googleblog.com, Google
+host-suffix, chrome.com, Google
+host-suffix, chromecast.com, Google
+host-suffix, chromeexperiments.com, Google
+host-suffix, chromestatus.com, Google
+host-suffix, chromium.org, Google
+host-suffix, crbug.com, Google
+host-suffix, whatbrowser.org, Google
+host-suffix, certificate-transparency.org, Google
+host-suffix, certificate-transparency.dev, Google
+host-suffix, creativelab5.com, Google
+host-suffix, debug.com, Google
+host-suffix, dialogflow.com, Google
+host-suffix, feedburner.com, Google
+host-suffix, firebaseio.com, Google
+host-suffix, firebaseapp.com, Google
+host-suffix, getmdl.io, Google
+host-suffix, gkecnapps.cn, Google
+host-suffix, godoc.org, Google
+host-suffix, golang.org, Google
+host-suffix, go.dev, Google
+host-suffix, google.dev, Google
+host-suffix, googleadservices.com, Google
+host-suffix, googleanalytics.com, Google
+host-suffix, googleapps.com, Google
+host-suffix, googlebot.com, Google
+host-suffix, googlecloud.com, Google
+host-suffix, googlecommerce.com, Google
+host-suffix, googledomains.com, Google
+host-suffix, googleearth.com, Google
+host-suffix, googlefiber.net, Google
+host-suffix, googlelabs.com, Google
+host-suffix, googlemashups.com, Google
+host-suffix, googleoptimize.com, Google
+host-suffix, googleplay.com, Google
+host-suffix, googlescholar.com, Google
+host-suffix, googlesyndication.com, Google
+host-suffix, googletagmanager.com, Google
+host-suffix, googletagservices.com, Google
+host-suffix, googletraveladservices.com, Google
+host-suffix, googleweblight.com, Google
+host-suffix, googlezip.net, Google
+host-suffix, gwtproject.org, Google
+host-suffix, itasoftware.com, Google
+host-suffix, kaggle.com, Google
+host-suffix, kaggle.io, Google
+host-suffix, madewithcode.com, Google
+host-suffix, material.io, Google
+host-suffix, polymer-project.org, Google
+host-keyword, recaptcha, Google
+host-suffix, schema.org, Google
+host-suffix, shattered.io, Google
+host-suffix, synergyse.com, Google
+host-suffix, tiltbrush.com, Google
+host-suffix, waveprotocol.org, Google
+host-suffix, web.dev, Google
+host-suffix, webmproject.org, Google
+host-suffix, webrtc.org, Google
+host-suffix, widevine.com, Google
+host-suffix, withgoogle.com, Google
+
+; Google 核心 IP 段兜底 (带 no-resolve 杜绝本地 DNS 抢答与延迟)
+ip-cidr, 8.8.8.8/32, Google, no-resolve
+ip-cidr, 8.8.4.4/32, Google, no-resolve
+ip-cidr, 35.190.247.0/24, Google, no-resolve
+ip-cidr, 64.233.160.0/19, Google, no-resolve
+ip-cidr, 66.102.0.0/20, Google, no-resolve
+ip-cidr, 66.249.80.0/20, Google, no-resolve
+ip-cidr, 72.14.192.0/18, Google, no-resolve
+ip-cidr, 74.125.0.0/16, Google, no-resolve
+ip-cidr, 108.177.8.0/21, Google, no-resolve
+ip-cidr, 142.250.0.0/15, Google, no-resolve
+ip-cidr, 172.217.0.0/16, Google, no-resolve
+ip-cidr, 173.194.0.0/16, Google, no-resolve
+ip-cidr, 209.85.128.0/17, Google, no-resolve
+ip-cidr, 216.58.192.0/19, Google, no-resolve
+ip-cidr, 216.239.32.0/19, Google, no-resolve
